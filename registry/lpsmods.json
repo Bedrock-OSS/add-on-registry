@@ -46,5 +46,17 @@
     "lpsm_bright": {
         "name": "Bright Add-On",
         "creator": "Legopitstop"
+    },
+    "lpsm_morefood": {
+        "name": "Lot's More Food Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_cb": {
+        "name": "Construction Blocks Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_lbg": {
+        "name": "Lightning Bolt Glass Add-On",
+        "creator": "Legopitstop"
     }
 }
