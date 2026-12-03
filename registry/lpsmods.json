@@ -14,5 +14,37 @@
     "lpsm_ubb": {
         "name": "Ultimate Block Breaker Add-On",
         "creator": "Legopitstop"
+    },
+    "lpsm_spawner_craft": {
+        "name": "Spawner Craft Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_barked": {
+        "name": "Barked Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_sm": {
+        "name": "Simple Magnets Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_canned": {
+        "name": "Canned Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_basaltblocks": {
+        "name": "Basalt Blocks Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_mh": {
+        "name": "More Honey Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_mg": {
+        "name": "More Gold Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_bright": {
+        "name": "Bright Add-On",
+        "creator": "Legopitstop"
     }
 }
